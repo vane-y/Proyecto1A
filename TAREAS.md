@@ -7,25 +7,25 @@
 
 | ID | Tarea | Rama | Responsable - Nombre | Usuario GitHub | Revisor | Usuario Revisor | Estado | Enlace al PR |
 |---|---|---|---|---|---|---|---|---|
-| T01 | Crear TAREAS.md | organizacion/asignaciones | Vanessa | vane-y | Vanessa | vane-y | En proceso |  |
-| T02 | Estructura base | estructura/base | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T03 | Web planteamiento | web/planteamiento | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T04 | Web metodologia | web/metodologia | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T05 | Web integrantes | web/integrantes | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T06 | Java problema 1 | java/problema-1 | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T07 | Docs problema 1 | docs/problema-1 | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T08 | Pruebas problema 1 | pruebas/problema-1 | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T09 | Java problema 2 | java/problema-2 | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T10 | Docs problema 2 | docs/problema-2 | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T11 | Pruebas problema 2 | pruebas/problema-2 | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T12 | Web resultados | web/resultados | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T13 | Web estilos | web/estilos | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T14 | Docs presentacion | docs/presentacion | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T15 | Docs portada repo | docs/portada-repo | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
-| T16 | Revision final | revision/final | Vanessa | vane-y | Vanessa | vane-y | Pendiente |  |
+| T01 | Crear TAREAS.md | organizacion/asignaciones | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/1 |
+| T02 | Estructura base | estructura/base | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/2 |
+| T03 | Web planteamiento | web/planteamiento | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/3 |
+| T04 | Web metodologia | web/metodologia | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/4 |
+| T05 | Web integrantes | web/integrantes | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/5 |
+| T06 | Java problema 1 | java/problema-1 | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/6 |
+| T07 | Docs problema 1 | docs/problema-1 | Vanessa | vane-y | Vanessa | vane-y |Integrado | https://github.com/vane-y/Proyecto1A/pull/7 |
+| T08 | Pruebas problema 1 | pruebas/problema-1 | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/8 |
+| T09 | Java problema 2 | java/problema-2 | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/9 |
+| T10 | Docs problema 2 | docs/problema-2 | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/10 |
+| T11 | Pruebas problema 2 | pruebas/problema-2 | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/11 |
+| T12 | Web resultados | web/resultados | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/12 |
+| T13 | Web estilos | web/estilos | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/13 |
+| T14 | Docs presentacion | docs/presentacion | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/14 |
+| T15 | Docs portada repo | docs/portada-repo | Vanessa | vane-y | Vanessa | vane-y |Integrado | https://github.com/vane-y/Proyecto1A/pull/15 |
+| T16 | Revision final | revision/final | Vanessa | vane-y | Vanessa | vane-y | Integrado |  |
 
 ## URL de la web
-Pendiente
+https://vane-y.github.io/Proyecto1A/
 
 ## Responsable de publicacion
 Usuario de github: vane-y
