@@ -119,15 +119,103 @@
       </div>
     </section>
       <!-- T05 -->
-    </section>
-    <section id="resultados">
-      <h2>Análisis de resultados</h2>
-      <!-- T12 -->
-    </section>
-    <section id="conclusion">
-      <h2>Conclusión</h2>
-      <!-- T12 -->
-    </section>
-  </main>
-</body>
-</html>
+   <section id="resultados">
+            <h2>Análisis de Resultados</h2>
+            <ul>
+                <li><strong>Módulo Vectorial:</strong> El programa calculó distancias exactas utilizando <code>Math.sqrt</code> y <code>Math.pow</code>, manejando correctamente coordenadas positivas, negativas y decimales, validando así la correcta implementación del Teorema de Pitágoras en Java.</li>
+                <li><strong>Módulo Fiscal:</strong> La implementación de la tabla de verdad mediante <code>if-else</code> fue exitosa. Evaluó correctamente las tasas de 0%, 8% y 16% en los cuatro escenarios lógicos. Además, la validación implementada demostró ser robusta al rechazar entradas de datos inválidas.</li>
+            </ul>
+        </section>
+
+        <!-- 7. DOCUMENTACIÓN PROBLEMA 1 (Extendida) -->
+        <section id="doc-problema1">
+            <h2>Documentación: Problema 1 (Módulo Vectorial)</h2>
+            <h3>Cálculo de Distancia y Magnitud Vectorial</h3>
+            
+            <div class="info-box">
+                <h4>Descripción del Módulo</h4>
+                <p>Este programa en Java fue diseñado para calcular la variación de posición y la distancia resultante entre dos puntos en un plano 2D. El software solicita las coordenadas iniciales y finales (x1, y1, x2, y2) y mediante el uso de variables de tipo <code>double</code>, calcula los incrementos en los ejes y aplica el Teorema de Pitágoras para obtener la magnitud del vector. Esto simula el cálculo de distancias entre nodos en redes de telecomunicaciones.</p>
+                <p><strong>Entradas:</strong> 4 variables decimales (coordenadas).<br>
+                <strong>Salidas:</strong> El incremento en X, el incremento en Y y la distancia final.</p>
+            </div>
+
+            <h3>Pruebas Manuales (Depuración - 10 corridas)</h3>
+            <p>Para validar la precisión del código, se diseñaron 10 casos de prueba manuales calculados previamente en papel. Se incluyeron números positivos, negativos, decimales y casos límite (como puntos idénticos).</p>
+            <table class="test-table">
+                <thead>
+                    <tr>
+                        <th>N°</th><th>X1</th><th>Y1</th><th>X2</th><th>Y2</th><th>Incremento X</th><th>Incremento Y</th><th>Distancia</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>01</td><td>0</td><td>0</td><td>10</td><td>0</td><td>10</td><td>0</td><td>10.0</td></tr>
+                    <tr><td>02</td><td>2</td><td>2</td><td>5</td><td>6</td><td>3</td><td>4</td><td>5.0</td></tr>
+                    <tr><td>03</td><td>-5</td><td>-5</td><td>5</td><td>5</td><td>10</td><td>10</td><td>14.14</td></tr>
+                    <tr><td>04</td><td>100</td><td>200</td><td>400</td><td>600</td><td>300</td><td>400</td><td>500.0</td></tr>
+                    <tr><td>05</td><td>50</td><td>50</td><td>-50</td><td>-50</td><td>-100</td><td>-100</td><td>141.42</td></tr>
+                    <tr><td>06</td><td>0</td><td>0</td><td>1200</td><td>1600</td><td>1200</td><td>1600</td><td>2000.0</td></tr>
+                    <tr><td>07</td><td>15.5</td><td>20.5</td><td>18.5</td><td>24.5</td><td>3.0</td><td>4.0</td><td>5.0</td></tr>
+                    <tr><td>08</td><td>-10</td><td>10</td><td>10</td><td>-10</td><td>20</td><td>-20</td><td>28.28</td></tr>
+                    <tr><td>09</td><td>500</td><td>500</td><td>500</td><td>500</td><td>0</td><td>0</td><td>0.0</td></tr>
+                    <tr><td>10</td><td>2</td><td>3</td><td>8</td><td>11</td><td>6</td><td>8</td><td>10.0</td></tr>
+                </tbody>
+            </table>
+            <p>Los resultados obtenidos en la consola coincidieron al 100% con los cálculos manuales, demostrando que las funciones <code>Math.pow</code> y <code>Math.sqrt</code> fueron implementadas correctamente.</p>
+
+            <h3>Instrucciones de Ejecución</h3>
+            <p>Para ejecutar este módulo, abre la terminal en la carpeta donde se encuentra el archivo fuente y escribe:</p>
+            <div class="terminal">
+                <span class="prompt">$</span> javac Problema1.java<br>
+                <span class="prompt">$</span> java Problema1
+            </div>
+        </section>
+
+        <!-- 8. DOCUMENTACIÓN PROBLEMA 2 (Extendida) -->
+        <section id="doc-problema2">
+            <h2>Documentación: Problema 2 (Módulo Fiscal)</h2>
+            <h3>Evaluador de Impuestos mediante Lógica Proposicional</h3>
+            
+            <div class="info-box">
+                <h4>Descripción del Módulo</h4>
+                <p>Este software automatiza el cálculo del impuesto a pagar por un equipo de cómputo, aplicando reglas fiscales predefinidas mediante operadores lógicos. El sistema recibe el precio base y evalúa dos proposiciones: <code>p</code> (si el comprador es estudiante) y <code>q</code> (si el equipo es educativo). Utiliza estructuras <code>if-else</code> y operadores lógicos (AND, XOR) para determinar si aplica la tasa del 0%, 8% o 16%, calculando finalmente el monto del impuesto y el total a pagar.</p>
+                <p><strong>Entradas:</strong> Precio base (double), p (int: 0 o 1), q (int: 0 o 1).<br>
+                <strong>Salidas:</strong> Tasa aplicada (%), monto del impuesto y costo final.</p>
+                <p><strong>Validación:</strong> El programa incluye un candado de seguridad: si el usuario ingresa un número distinto a 0 o 1 en las variables lógicas, el software detiene la ejecución y muestra un mensaje de error para evitar cálculos fiscales erróneos.</p>
+            </div>
+
+            <h3>Pruebas Manuales (Depuración - 10 corridas)</h3>
+            <p>Se evaluaron los 4 escenarios lógicos de la tabla de verdad, incluyendo precios con decimales y cifras grandes, además de casos de error para probar la robustez del sistema.</p>
+            <table class="test-table">
+                <thead>
+                    <tr>
+                        <th>N°</th><th>Precio Base</th><th>p (Estudiante)</th><th>q (Equipo)</th><th>Tasa</th><th>Monto Impuesto</th><th>Costo Final</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>01</td><td>$15,000.00</td><td>1</td><td>1</td><td>0%</td><td>$0.00</td><td>$15,000.00</td></tr>
+                    <tr><td>02</td><td>$25,500.50</td><td>1</td><td>0</td><td>8%</td><td>$2,040.04</td><td>$27,540.54</td></tr>
+                    <tr><td>03</td><td>$8,000.00</td><td>0</td><td>1</td><td>8%</td><td>$640.00</td><td>$8,640.00</td></tr>
+                    <tr><td>04</td><td>$12,000.00</td><td>0</td><td>0</td><td>16%</td><td>$1,920.00</td><td>$13,920.00</td></tr>
+                    <tr><td>05</td><td>$35,000.00</td><td>1</td><td>1</td><td>0%</td><td>$0.00</td><td>$35,000.00</td></tr>
+                    <tr><td>06</td><td>$45,999.99</td><td>0</td><td>0</td><td>16%</td><td>$7,360.00</td><td>$53,359.99</td></tr>
+                    <tr><td>07</td><td>$9,999.00</td><td>1</td><td>0</td><td>8%</td><td>$799.92</td><td>$10,798.92</td></tr>
+                    <tr><td>08</td><td>$18,750.50</td><td>0</td><td>1</td><td>8%</td><td>$1,500.04</td><td>$20,250.54</td></tr>
+                    <tr><td>09</td><td>$150,000.00</td><td>0</td><td>0</td><td>16%</td><td>$24,000.00</td><td>$174,000.00</td></tr>
+                    <tr><td>10 (Error)</td><td>$5,000.00</td><td>5</td><td>0</td><td colspan="3">Error: escribe solo 1 o 0</td></tr>
+                </tbody>
+            </table>
+            <p>Las pruebas confirmaron que el programa aplica las tasas correctamente y que el candado de validación funciona, impidiendo que datos basura afecten el resultado fiscal.</p>
+
+            <h3>Instrucciones de Ejecución</h3>
+            <p>Para ejecutar este módulo, abre la terminal en la carpeta del archivo fuente y escribe:</p>
+            <div class="terminal">
+                <span class="prompt">$</span> javac Problema2.java<br>
+                <span class="prompt">$</span> java Problema2
+            </div>
+        </section>
+
+        <!-- 9. CONCLUSIÓN (Extendida) -->
+        <section id="conclusion">
+            <h2>Conclusión</h2>
+            <p>El desarrollo del proyecto integrador <em>SimuVector-TIC</em> representó un ejercicio académico de gran valor que nos permitió comprobar, de manera práctica, que la programación es una herramienta transversal capaz de conectar todas las áreas de nuestra formación como ingenieros. A lo largo de este semestre, logramos adquirir las competencias aprendidas en las distintas asignaturas y aplicarlas en un contexto real.</p>
+            </section>  
