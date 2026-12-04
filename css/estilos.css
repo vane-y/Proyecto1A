@@ -1,1 +1,165 @@
 /* Estilos de SimuVector-TIC (se completan en T13) */
+/* Estilos de SimuVector-TIC */
+
+:root {
+  --fondo: #0b1020;
+  --tarjeta: #141b34;
+  --interior: #0f1630;
+  --borde: #27325c;
+  --texto: #e6e9f5;
+  --suave: #aab3d1;
+  --azul: #38bdf8;
+  --morado: #a78bfa;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* Encabezado con degradado */
+header {
+  text-align: center;
+  padding: 3rem 1rem 2.5rem;
+  background: linear-gradient(135deg, #1e1b4b, #0c4a6e);
+  border-bottom: 1px solid var(--borde);
+}
+
+header h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 6vw, 3rem);
+  background: linear-gradient(90deg, var(--azul), var(--morado));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+header p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--suave);
+}
+
+/* Contenido principal */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+/* Cada seccion es una tarjeta */
+section {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  margin-top: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--borde);
+  color: #ffffff;
+}
+
+h3 {
+  color: var(--azul);
+  margin-bottom: 0.25rem;
+}
+
+p, li {
+  color: var(--texto);
+}
+
+a {
+  color: var(--azul);
+}
+
+a:hover {
+  color: var(--morado);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--morado);
+  outline-offset: 2px;
+}
+
+code {
+  background: var(--interior);
+  border: 1px solid var(--borde);
+  border-radius: 4px;
+  padding: 0.1rem 0.4rem;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9em;
+}
+
+/* Las 6 D's como cuadros numerados */
+#metodologia ol {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  counter-reset: etapa;
+}
+
+#metodologia ol li {
+  counter-increment: etapa;
+  background: var(--interior);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+#metodologia ol li::before {
+  content: "0" counter(etapa);
+  display: block;
+  width: fit-content;
+  margin-bottom: 0.5rem;
+  padding: 0.1rem 0.6rem;
+  border-radius: 6px;
+  background: var(--azul);
+  color: #06121f;
+  font-weight: 700;
+}
+
+/* Tablas */
+.tabla-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid var(--borde);
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+}
+
+th {
+  background: #1e2a5a;
+  color: #ffffff;
+}
+
+tr:nth-child(even) td {
+  background: var(--interior);
+}
+
+/* Imagenes */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
