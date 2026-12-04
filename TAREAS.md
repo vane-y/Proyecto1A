@@ -2,7 +2,7 @@
 
 **Equipo:** 10
 **Título del proyecto:** SimuVector-TIC
-**URL del repositorio:** https://github.com/veleta/Proyecto1A-.git
+**URL del repositorio:** https://github.com/vane-y/Proyecto1A
 **URL de la página del proyecto:** https://vane-y.github.io/Proyecto1A/
 
 | ID | Tarea | Rama | Responsable - Nombre | Usuario GitHub | Revisor | Usuario Revisor | Estado | Enlace al PR |
