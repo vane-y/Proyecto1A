@@ -3,7 +3,7 @@
 **Equipo:** 10
 **Título del proyecto:** SimuVector-TIC
 **URL del repositorio:** https://github.com/veleta/Proyecto1A-.git
-**URL de la página del proyecto:** 
+**URL de la página del proyecto:** https://vane-y.github.io/Proyecto1A/
 
 | ID | Tarea | Rama | Responsable - Nombre | Usuario GitHub | Revisor | Usuario Revisor | Estado | Enlace al PR |
 |---|---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@
 | T13 | Web estilos | web/estilos | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/13 |
 | T14 | Docs presentacion | docs/presentacion | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/14 |
 | T15 | Docs portada repo | docs/portada-repo | Vanessa | vane-y | Vanessa | vane-y |Integrado | https://github.com/vane-y/Proyecto1A/pull/15 |
-| T16 | Revision final | revision/final | Vanessa | vane-y | Vanessa | vane-y | Integrado |  |
+| T16 | Revision final | revision/final | Vanessa | vane-y | Vanessa | vane-y | Integrado | https://github.com/vane-y/Proyecto1A/pull/16 |
 
 ## URL de la web
 https://vane-y.github.io/Proyecto1A/
